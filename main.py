@@ -16,6 +16,9 @@ LINE = (
 
 
 def main() -> None:
+    for anchor in ("Bitcoin", "AI", "2027"):
+        if anchor not in LINE:
+            raise ValueError(f"line must name {anchor}: {LINE!r}")
     if not 1 <= len(LINE) <= 180:
         raise ValueError(f"line is {len(LINE)} characters, gate is 1-180")
     if not LINE.strip():
